@@ -1,0 +1,6 @@
+{
+  "name": "Swaraj Patil Portfolio",
+  "description": "Monochromatic interactive developer portfolio for Swaraj Patil, featuring projects like AI ATS Resume Checker, Job Portal, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
